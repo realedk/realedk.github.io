@@ -1,8 +1,8 @@
 {
-  "version": "1.7.1",
+  "version": "2.3",
   "mac": {
     "url": "downloads/Layout-Manager-macOS.zip",
-    "size": "1.8 MB"
+    "size": "1.9 MB"
   },
   "ios": null
 }
